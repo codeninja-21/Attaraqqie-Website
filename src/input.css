@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+    /* Colors */
+    --color-primary: #FFFFFF;
+    --color-secondary: #F8FAFC;
+    --color-accent: #DBEAFE;
+
+    --color-neutral-300: #D4D4D4;
+    --color-neutral-400: #A1A1A1;
+    --color-neutral-500: #737373;
+    --color-neutral-600: #404040;
+    --color-neutral-700: #404040;
+    --color-neutral-800: #262626;
+
+    --color-blue-100: #DBEAFE;
+    --color-blue-300: #93C5FD;
+    --color-blue-500: #2563EB;
+    --color-blue-700: #1D4ED8;
+    --color-blue-900: #1E3A8A;
+    
+    --color-accent-100: #E0F2FE;
+    --color-accent-300: #7DD3FC;
+    --color-accent-500: #1E88C8;
+    --color-accent-700: #0E7490;
+    --color-accent-900: #083344;
+
+    --color-dark-100: #F1F5F9;
+    --color-dark-300: #CBD5F5;
+    --color-dark-500: #64748B;
+    --color-dark-700: #334155;
+    --color-dark-900: #0F172A;
+
+    /* Font */
+    --font-manrope: 'Manrope', sans-serif;
+    --font-jakarta: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+    h1, h2 {
+        @apply font-manrope;
+        font-weight: 700;
+    }
+
+    h3, h4, h5, h6 {
+        @apply font-manrope;
+        font-weight: 600;
+    }
+
+    h1 {
+        @apply text-[84px] max-lg:text-[46px] max-md:text-[46px] max-sm:text-[46px];
+    }
+
+    h2 {
+        @apply text-[64px] max-lg:text-[46px] max-md:text-[40px] max-sm:text-[40px];
+    }
+
+    h3 {
+        @apply text-[32px] max-lg:text-[24px] max-md:text-[24px] max-sm:text-[24px];
+    }
+
+    h4 {
+        @apply text-[28px] max-lg:text-[28px] max-md:text-[28px] max-sm:text-[28px];
+    }
+
+    h5 {
+        @apply text-[22px] max-lg:text-[22px] max-md:text-[22px] max-sm:text-[22px];
+    }
+
+    h6 {
+        @apply text-[18px] max-lg:text-[18px] max-md:text-[18px] max-sm:text-[18px];
+    }
+
+    p {
+        @apply font-jakarta;
+        font-weight: 500;
+    }
+
+    a {
+        @apply font-jakarta;
+        font-weight: 500;
+    }
+}
