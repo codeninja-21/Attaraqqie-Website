@@ -11,92 +11,161 @@
     <title>Attaraqqie</title>
 </head>
 <body class="">
-    <section class="w-full h-screen bg-[url('../assets/Images/Hero.webp')] bg-cover bg-position-[35%_center] overflow-hidden">
-        <div class="w-auto h-full mx-12.5 max-md:mx-6.25">
-            <div class="relative w-full h-full flex flex-col justify-between py-6">
-                <nav class="flex items-center justify-between">
-                    <img src="../assets/Logo/logo.svg" alt="logo" class="w-14 h-14">
+    <!-- Custom cursor -->
+    <div class="cursor fixed top-0 left-0 w-2.75 h-2.75 rounded-full bg-accent-500 pointer-events-none z-[9999]"></div>
+    <div class="relative">
+        <section class="w-full h-screen sticky top-0 bg-[url('../assets/Images/Hero.webp')] bg-cover bg-position-[35%_center] overflow-hidden">
+            <div class="w-auto h-full mx-12.5 max-md:mx-6.25">
+                <div class="relative w-full h-full flex flex-col justify-between py-6">
+                    <nav class="flex items-center justify-between">
+                        <img src="../assets/Logo/logo.svg" alt="logo" class="w-14 h-14">
 
-                    <div class="flex flex-row gap-3.75 max-lg:hidden">
-                        <a href="" class="bg-accent/20 backdrop-blur-[10px] text-primary py-3.5 px-5 rounded-lg flex flex-row gap-6.25 items-center">
-                            <h6>Beranda</h6>
-                            <h6>Tentang Kami</h6>
-                            <h6>Siswa</h6>
-                            <h6>Manajemen</h6>
-                        </a>
+                        <div class="flex flex-row gap-3.75 max-lg:hidden">
+                            <div class="nav-pill nav-links bg-accent/20 backdrop-blur-[10px] py-3.5 px-5 rounded-lg flex flex-row items-center gap-5">
+                                <a href="" class="nav-link text-primary"><h6>Beranda</h6></a>
+                                <a href="" class="nav-link text-primary"><h6>Tentang Kami</h6></a>
+                                <a href="" class="nav-link text-primary"><h6>Siswa</h6></a>
+                                <a href="" class="nav-link text-primary"><h6>Manajemen</h6></a>
+                            </div>
 
-                        <a href="" class="bg-accent/20 backdrop-blur-[10px] text-primary py-3.5 px-5 rounded-lg flex flex-row gap-3 items-center">
-                            <div class="w-2.75 h-2.75 bg-dark-100 rounded-full"></div>
-                            <h6>Berita</h6>
-                        </a>
+                            <a href="" id="nav-berita" class="nav-pill bg-accent/20 backdrop-blur-[10px] text-primary py-3.5 px-5 rounded-lg flex flex-row gap-3 items-center">
+                                <div class="w-2.75 h-2.75 bg-dark-100 rounded-full"></div>
+                                <h6>Berita</h6>
+                            </a>
 
-                        <a href="" class="bg-dark-900 text-primary py-3.5 px-5 rounded-lg">
-                            <h6>Kontak Kami</h6>
-                        </a>
-                    </div>
-    
-                    <div class="hidden max-lg:flex items-center flex-col gap-1">
-                        <div class="w-5 h-0.5 mr-auto bg-primary"></div>
-                        <div class="w-9 h-0.5 bg-primary"></div>
-                        <div class="w-5 h-0.5 ml-auto bg-primary"></div>
-                    </div>
-                </nav>
+                            <a href="" class="nav-pill bg-dark-900 text-primary py-3.5 px-5 rounded-lg">
+                                <h6>Kontak Kami</h6>
+                            </a>
+                        </div>
+        
+                        <div id="hamburger" class="hidden max-lg:flex items-center flex-col gap-1">
+                            <div class="w-5 h-0.5 mr-auto bg-primary"></div>
+                            <div class="w-9 h-0.5 bg-primary"></div>
+                            <div class="w-5 h-0.5 ml-auto bg-primary"></div>
+                        </div>
+                    </nav>
 
-                <div class="absolute right-0 top-37.5 flex flex-col gap-5 max-md:hidden">
-                    <div class="flex flex-col gap-1">
-                        <div class="w-full h-0.5 bg-primary"></div>
-                        <h6 class="text-primary/70">Siswa</h6>
-                        <h2 class="text-primary h-14 flex items-center ml-auto">130+</h2>
+                    <div class="absolute right-0 w-40 top-37.5 flex flex-col gap-5 max-md:hidden">
+                        <div class="flex flex-col gap-1">
+                            <div id="stat-line-1" class="w-full h-0.5 bg-primary origin-left scale-x-0"></div>
+                            <div class="overflow-hidden">
+                                <h6 id="stat-text-1" class="text-primary/70">Siswa</h6>
+                            </div>
+                            <h2 id="stat-num-1" class="text-primary h-14 flex items-center ml-auto">0+</h2>
+                        </div>
+                        <div class="flex flex-col gap-1">
+                            <div id="stat-line-2" class="w-full h-0.5 bg-primary origin-left scale-x-0"></div>
+                            <div class="overflow-hidden">
+                                <h6 id="stat-text-2" class="text-primary/70">Guru</h6>
+                            </div>
+                            <h2 id="stat-num-2" class="text-primary h-14 flex items-center ml-auto">0+</h2>
+                        </div>
                     </div>
-                    <div class="flex flex-col gap-1">
-                        <div class="w-full h-0.5 bg-primary"></div>
-                        <h6 class="text-primary/70">Guru</h6>
-                        <h2 class="text-primary h-14 flex items-center ml-auto">30+</h2>
-                    </div>
-                </div>
 
-                <div class="">
-                    <div class="relative inline-block w-fit">
-                        <h1 class="text-primary">Mts Attaraqqie</h1>
-                        <div class="w-2.75 h-2.75 bg-accent-500 rounded-full absolute -right-3.5 bottom-8 max-lg:bottom-3.75 inline-block"></div>
+                    <div class="">
+                        <div class="relative inline-block w-fit">
+                            <h1 id="hero-title" class="text-primary">Mts Attaraqqie</h1>
+                            <div class="w-2.75 h-2.75 bg-accent-500 rounded-full absolute -right-3.5 bottom-8 max-lg:bottom-3.75 inline-block"></div>
+                        </div>
+                        <div id="hero-line" class="w-full h-0.5 bg-primary"></div>
                     </div>
-                    <div class="w-full h-0.5 bg-primary"></div>
                 </div>
             </div>
-        </div>
-    </section>
-    
-    <section class="py-35">
-        <div class="mx-6.25">
-            <div class="m-auto flex flex-row items-center max-w-250 gap-12 max-lg:flex-col max-lg:gap-8">
-                <div class="relative">
-                    <img src="../assets/Images/About.webp" alt="" class="rounded-[10px]">
-                    <div class="hidden max-lg:absolute top-3.5 left-5 max-lg:flex items-center justify-center gap-2">
-                        <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
-                        <h6 class="text-primary m-0">Tentang Sekolah</h6>
+        </section>
+        
+        <section class="pt-35 pb-10 relative z-10 bg-primary">
+            <div class="mx-auto px-6.25 max-w-7xl">
+                <div class="m-auto flex flex-row items-center max-w-250 gap-12 max-lg:flex-col max-lg:gap-8">
+                    <div class="relative">
+                        <img id="about-img" src="../assets/Images/About.webp" alt="" class="rounded-[10px]">
+                        <div class="about-item hidden max-lg:absolute top-3.5 left-5 max-lg:flex items-center justify-center gap-2">
+                            <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
+                            <h6 class="text-primary m-0">Tentang Sekolah</h6>
+                        </div>
                     </div>
-                </div>
-                
-                <div class=" flex flex-col gap-8">
-                    <div class="flex flex-row items-center gap-3 max-lg:hidden">
-                        <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
-                        <h6 class="text-neutral-800 m-0">Tentang Sekolah</h6>
+                    
+                    <div class=" flex flex-col gap-8">
+                        <div class="about-item flex flex-row items-center gap-3 max-lg:hidden">
+                            <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
+                            <h6 class="text-neutral-800 m-0">Tentang Sekolah</h6>
+                        </div>
+                        <h3 class="about-item text-neutral-800">Madrasah yang Membentuk Generasi Berilmu dan Berakhlak</h3>
+                        <p class="about-item text-neutral-800 font-jakarta text-[15px] m-0">MTs Attaraqqie hadir sebagai lembaga pendidikan yang menanamkan nilai ilmu, iman, dan akhlak. Melalui pendidikan yang berkualitas, madrasah ini membimbing siswa untuk tumbuh menjadi generasi yang berprestasi dan berkarakter.</p>
+                        <div class="about-item w-fit btn-underline">
+                            <a href="" class="w-fit">
+                                <p class="text-neutral-800 text-[15px] w-fit">Pelajari Lebih Lanjut</p>
+                                <div class="w-full h-0.5 bg-accent-500"></div>
+                            </a>
+                        </div>
                     </div>
-                    <h3 class="text-neutral-800">Madrasah yang Membentuk Generasi Berilmu dan Berakhlak</h3>
-                    <p class="text-neutral-800 font-jakarta text-[16px] m-0">MTs Attaraqqie hadir sebagai lembaga pendidikan yang menanamkan nilai ilmu, iman, dan akhlak. Melalui pendidikan yang berkualitas, madrasah ini membimbing siswa untuk tumbuh menjadi generasi yang berprestasi dan berkarakter.</p>
-                    <div class="w-fit">
-                        <a href="" class="w-fit">
-                            <p class="text-neutral-800 text-[16px] w-fit">Pelajari Lebih Lanjut</p>
-                            <div class="w-full h-0.5 bg-accent-500"></div>
-                        </a>
-                    </div>
-                </div>
 
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="w-full h-screen">
+        <section class="w-full py-35 max-lg:py-24 max-md:py-18 relative z-10 bg-primary">
+            <div class="mx-auto px-6.25 max-w-360">
+                <div class="w-full px-8 max-md:px-0 flex flex-row gap-8 items-center max-lg:flex-col">
+                    <div class="news-card flex flex-col gap-6 w-full">
+                        <div class="w-full h-80 max-md:h-56 rounded-[10px] overflow-hidden">
+                            <img src="../assets/Images/News1.png" alt="" class="w-full h-full object-cover">   
+                        </div>
+                        <div class="px-2 flex flex-col gap-32 max-md:gap-8">
+                            <div class="news-text flex flex-col gap-4.25">
+                                <h5 class="text-neutral-800">Belajar Mengajar</h5>
+                                <p class="text-neutral-600">Beragam aktivitas yang membangun kekompakan, kepedulian, dan semangat belajar siswa dalam...</p>
+                            </div>
+                            <div class="w-fit btn-underline">
+                                <a href="" class="w-fit">
+                                    <p class="text-neutral-800 text-[15px] w-fit">Pelajari Lebih Lanjut</p>
+                                    <div class="w-full h-0.5 bg-accent-500"></div>
+                                </a>
+                            </div>  
+                        </div>
+                    </div>
+                    
+                    <div class="news-card flex flex-col gap-6 w-full">
+                        <div class="w-full h-80 max-md:h-56 rounded-[10px] overflow-hidden">
+                            <img src="../assets/Images/News1.png" alt="" class="w-full h-full object-cover">   
+                        </div>
+                        <div class="px-2 flex flex-col gap-32 max-md:gap-8">
+                            <div class="news-text flex flex-col gap-4.25">
+                                <h5 class="text-neutral-800">Belajar Mengajar</h5>
+                                <p class="text-neutral-600">Beragam aktivitas yang membangun kekompakan, kepedulian, dan semangat belajar siswa dalam...</p>
+                            </div>
+                            <div class="w-fit btn-underline">
+                                <a href="" class="w-fit">
+                                    <p class="text-neutral-800 text-[15px] w-fit">Pelajari Lebih Lanjut</p>
+                                    <div class="w-full h-0.5 bg-accent-500"></div>
+                                </a>
+                            </div>  
+                        </div>
+                    </div>
+                    
+                    <div class="news-card flex flex-col gap-6 w-full">
+                        <div class="w-full h-80 max-md:h-56 rounded-[10px] overflow-hidden">
+                            <img src="../assets/Images/News1.png" alt="" class="w-full h-full object-cover">   
+                        </div>
+                        <div class="px-2 flex flex-col gap-32 max-md:gap-8">
+                            <div class="news-text flex flex-col gap-4.25">
+                                <h5 class="text-neutral-800">Belajar Mengajar</h5>
+                                <p class="text-neutral-600">Beragam aktivitas yang membangun kekompakan, kepedulian, dan semangat belajar siswa dalam...</p>
+                            </div>
+                            <div class="w-fit btn-underline">
+                                <a href="" class="w-fit">
+                                    <p class="text-neutral-800 text-[15px] w-fit">Pelajari Lebih Lanjut</p>
+                                    <div class="w-full h-0.5 bg-accent-500"></div>
+                                </a>
+                            </div>  
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="relative h-[400vh]">
+    <section class="w-full h-screen sticky top-0">
         <div class="relative h-full">
             <div class="h-full">
                 <div class="absolute inset-0 bg-[url('../assets/Images/activity.webp')] bg-cover bg-center"></div>
@@ -110,7 +179,7 @@
 
                     <div class="max-w-115">
                         <h5 class="text-dark-100">Belajar Mengajar</h5>
-                        <p class="text-dark-100/80 text-[16px] mt-2.5">
+                        <p class="text-dark-100/80 text-[15px] mt-2.5">
                             Beragam aktivitas yang membangun kekompakan, kepedulian, dan semangat belajar siswa dalam lingkungan madrasah yang positif.
                         </p>
                     </div>
@@ -118,10 +187,11 @@
             </div>
         </div>
     </section>
+    </div>
 
-    <section class="w-full h-175 flex items-center justify-center">
-        <div class="mx-12">
-            <div class="m-auto flex flex-row items-center justify-between gap-17.5 max-w-275 max-lg:flex-col">
+    <section class="w-full py-35 max-lg:py-24 max-md:py-18 flex items-center justify-center">
+        <div class="mx-12 max-md:mx-6.25 w-full">
+            <div class="m-auto flex flex-row items-center justify-between gap-17.5 max-w-275 max-lg:flex-col max-lg:gap-10">
                 <div class="w-full">
                     <div class="flex flex-row items-center gap-3">
                         <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
@@ -130,7 +200,7 @@
 
                     <div class="mt-8">
                         <h3 class="text-neutral-800">Komitmen Madrasah dalam Mendorong Prestasi Siswa</h3>
-                        <p class="text-neutral-600 text-[16px] mt-4.5 max-w-140">
+                        <p class="text-neutral-600 text-[15px] mt-4.5 max-w-140">
                             Madrasah memberikan dukungan penuh terhadap pengembangan potensi siswa melalui pembinaan akademik, kegiatan ekstrakurikuler, dan lingkungan belajar yang kondusif. Hal ini mendorong lahirnya prestasi yang membanggakan di berbagai bidang.
                         </p>
                     </div>
@@ -138,7 +208,7 @@
 
                 <div class="w-full">
                     <div class="rounded-[15px] overflow-hidden">
-                        <img src="../assets/Images/winner.webp" alt="prestasi" class="w-full h-125 object-cover max-lg:h-75" />
+                        <img src="../assets/Images/winner.webp" alt="prestasi" class="w-full h-125 object-cover max-lg:h-75 max-md:h-56" />
                     </div>
                 </div>
             </div>
@@ -146,85 +216,105 @@
     </section>
 
     <section class="pb-35 max-lg:pb-24 max-md:pb-18">
-        <div class="mx-auto max-md:mx-6.25">
-            <div class="flex flex-row justify-center gap-7.5 max-lg:grid-cols-2 max-md:grid-cols-1">
-                <div class="flex flex-row rounded-[15px] bg-blue-100/32 p-4">
-                    <div class="relative w-61.25 m-3">
-                        <div class="flex flex-row items-center gap-3">
-                            <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
-                            <h6 class="text-neutral-600 m-0">Masjid</h6>
+        <div class="mx-auto px-6.25 max-md:px-4">
+            <div class="flex flex-row justify-center gap-7.5 max-lg:flex-col max-lg:items-center">
+                <div class="feature-card feature-open flex flex-row rounded-[15px] p-4 transition-all duration-300 max-md:flex-col max-md:gap-4">
+                    <div class="relative w-61.25 max-md:w-full m-3 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-row items-center gap-3">
+                                <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
+                                <h6 class="text-neutral-600 m-0">Masjid</h6>
+                            </div>
+                            <h5 class="text-neutral-600 mt-4.5">Masjid Sekolah</h5>
+                            <p class="text-neutral-600/70 text-[15px] mt-2.5">Tempat ibadah nyaman dan kegiatan keagamaan</p>
                         </div>
-                        <h5 class="text-neutral-600 mt-4.5">Masjid Sekolah</h5>
-                        <p class="text-neutral-600/70 text-[16px] mt-2.5">Tempat ibadah nyaman dan kegiatan keagamaan</p>
-                        <div class="absolute left-0 bottom-0">
-                            <img src="../assets/Icons/Arrow.svg" alt="">
-                        </div>
-                    </div>
-                    <div class="rounded-lg overflow-hidden">
-                        <img src="../assets/Images/News3.png" alt="masjid" class="w-61.25 h-61.25 object-cover" />
-                    </div>
-                </div>
-
-                <div class="flex flex-row rounded-[15px] bg-neutral-300/30 p-4">
-                    <div class="relative w-61.25 m-3">
-                        <div class="flex flex-row items-center gap-3">
-                            <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
-                            <h6 class="text-neutral-600 m-0">Aula</h6>
-                        </div>
-                        <h5 class="text-neutral-600 mt-4.5">Aula Serbaguna</h5>
-                        <p class="text-neutral-600/70 text-[16px] mt-2.5">Ruang kegiatan, acara, dan pertemuan siswa</p>
-                        <div class="absolute left-0 bottom-0">
-                            <img src="../assets/Icons/Arrow.svg" alt="">
+                        <div class="md:absolute md:left-0 md:bottom-0 max-md:mt-6 max-md:self-start">
+                            <svg width="17" height="15" viewBox="0 0 17 15" xmlns="http://www.w3.org/2000/svg" class="feature-arrow w-6 h-6">
+                                <path d="M1 6.36377C0.447715 6.36377 0 6.81148 0 7.36377C0 7.91605 0.447715 8.36377 1 8.36377V7.36377V6.36377ZM16.7071 8.07088C17.0976 7.68035 17.0976 7.04719 16.7071 6.65666L10.3431 0.292702C9.95262 -0.0978227 9.31946 -0.0978227 8.92893 0.292702C8.53841 0.683226 8.53841 1.31639 8.92893 1.70692L14.5858 7.36377L8.92893 13.0206C8.53841 13.4111 8.53841 14.0443 8.92893 14.4348C9.31946 14.8254 9.95262 14.8254 10.3431 14.4348L16.7071 8.07088ZM1 7.36377V8.36377H16V7.36377V6.36377H1V7.36377Z"/>
+                            </svg>
                         </div>
                     </div>
-                    <div class="rounded-lg hidden">
-                        <img src="../assets/Images/News4.png" alt="masjid" class="w-61.25 h-61.25 object-cover" />
+                    <div class="feature-image rounded-lg overflow-hidden">
+                        <div class="w-61.25 h-full max-md:w-full max-md:h-auto">
+                            <img src="../assets/Images/News3.png" alt="masjid" class="w-full h-full max-md:h-61.25 object-cover" />
+                        </div>
                     </div>
                 </div>
 
-                <div class="flex flex-row rounded-[15px] bg-neutral-300/30 p-4">
-                    <div class="relative w-61.25 m-3">
-                        <div class="flex flex-row items-center gap-3">
-                            <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
-                            <h6 class="text-neutral-600 m-0">Perpus</h6>
+                <div class="feature-card flex flex-row rounded-[15px] p-4 transition-all duration-300 max-md:flex-col max-md:gap-4">
+                    <div class="relative w-61.25 max-md:w-full m-3 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-row items-center gap-3">
+                                <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
+                                <h6 class="text-neutral-600 m-0">Aula</h6>
+                            </div>
+                            <h5 class="text-neutral-600 mt-4.5">Aula Serbaguna</h5>
+                            <p class="text-neutral-600/70 text-[15px] mt-2.5">Ruang kegiatan, acara, dan pertemuan siswa</p>
                         </div>
-                        <h5 class="text-neutral-600 mt-4.5">Perpustakaan</h5>
-                        <p class="text-neutral-600/70 text-[16px] mt-2.5">Sumber belajar lengkap dan suasana membaca nyaman</p>
-                        <div class="absolute left-0 bottom-0">
-                            <img src="../assets/Icons/Arrow.svg" alt="">
+                        <div class="md:absolute md:left-0 md:bottom-0 max-md:mt-6 max-md:self-start">
+                            <svg width="17" height="15" viewBox="0 0 17 15" xmlns="http://www.w3.org/2000/svg" class="feature-arrow w-6 h-6">
+                                <path d="M1 6.36377C0.447715 6.36377 0 6.81148 0 7.36377C0 7.91605 0.447715 8.36377 1 8.36377V7.36377V6.36377ZM16.7071 8.07088C17.0976 7.68035 17.0976 7.04719 16.7071 6.65666L10.3431 0.292702C9.95262 -0.0978227 9.31946 -0.0978227 8.92893 0.292702C8.53841 0.683226 8.53841 1.31639 8.92893 1.70692L14.5858 7.36377L8.92893 13.0206C8.53841 13.4111 8.53841 14.0443 8.92893 14.4348C9.31946 14.8254 9.95262 14.8254 10.3431 14.4348L16.7071 8.07088ZM1 7.36377V8.36377H16V7.36377V6.36377H1V7.36377Z"/>
+                            </svg>
                         </div>
                     </div>
-                    <div class="rounded-lg hidden">
-                        <img src="../assets/Images/News2.png" alt="masjid" class="w-61.25 h-61.25 object-cover" />
+                    <div class="feature-image rounded-lg overflow-hidden">
+                        <div class="w-61.25 h-full max-md:w-full max-md:h-auto">
+                            <img src="../assets/Images/News4.png" alt="aula" class="w-full h-full max-md:h-61.25 object-cover" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feature-card flex flex-row rounded-[15px] p-4 transition-all duration-300 max-md:flex-col max-md:gap-4">
+                    <div class="relative w-61.25 max-md:w-full m-3 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-row items-center gap-3">
+                                <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
+                                <h6 class="text-neutral-600 m-0">Perpus</h6>
+                            </div>
+                            <h5 class="text-neutral-600 mt-4.5">Perpustakaan</h5>
+                            <p class="text-neutral-600/70 text-[15px] mt-2.5">Sumber belajar lengkap dan suasana membaca nyaman</p>
+                        </div>
+                        <div class="md:absolute md:left-0 md:bottom-0 max-md:mt-6 max-md:self-start">
+                            <svg width="17" height="15" viewBox="0 0 17 15" xmlns="http://www.w3.org/2000/svg" class="feature-arrow w-6 h-6">
+                                <path d="M1 6.36377C0.447715 6.36377 0 6.81148 0 7.36377C0 7.91605 0.447715 8.36377 1 8.36377V7.36377V6.36377ZM16.7071 8.07088C17.0976 7.68035 17.0976 7.04719 16.7071 6.65666L10.3431 0.292702C9.95262 -0.0978227 9.31946 -0.0978227 8.92893 0.292702C8.53841 0.683226 8.53841 1.31639 8.92893 1.70692L14.5858 7.36377L8.92893 13.0206C8.53841 13.4111 8.53841 14.0443 8.92893 14.4348C9.31946 14.8254 9.95262 14.8254 10.3431 14.4348L16.7071 8.07088ZM1 7.36377V8.36377H16V7.36377V6.36377H1V7.36377Z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="feature-image rounded-lg overflow-hidden">
+                        <div class="w-61.25 h-full max-md:w-full max-md:h-auto">
+                            <img src="../assets/Images/News2.png" alt="perpustakaan" class="w-full h-full max-md:h-61.25 object-cover" />
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="w-full h-screen bg-blue-100/30"> <!-- py-[140px] max-lg:py-[96px] max-md:py-[72px] -->
+    <section class="w-full max-lg:h-auto bg-blue-100/50"> <!-- py-[140px] max-lg:py-[96px] max-md:py-[72px] -->
         <div class="w-full h-full">
-            <div class="h-full flex flex-row items-center justify-between max-lg:flex-col">
-                <div class="w-[50vw] h-full">
-                    <img src="../assets/Images/News2.png" alt="galeri" class="w-full h-full object-cover max-lg:h-75" />
+            <div class="h-full flex flex-row items-stretch justify-between max-lg:flex-col">
+                <div class="w-[50vw] max-lg:w-full h-screen max-lg:h-75 max-md:h-56">
+                    <img src="../assets/Images/News2.png" alt="galeri" class="w-full h-full object-cover" />
                 </div>
 
-                <div class="w-[50%] mx-14">
-                    <div class="flex flex-row items-center gap-3">
-                        <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
-                        <h6 class="text-neutral-800 m-0">Galeri</h6>
-                    </div>
+                <div class="w-[50%] max-lg:w-full mx-14 max-lg:mx-0 max-lg:px-6.25 max-lg:py-12 max-md:py-10 flex items-center">
+                    <div>
+                        <div class="flex flex-row items-center gap-3">
+                            <div class="w-2.75 h-2.75 bg-accent-500 rounded-full"></div>
+                            <h6 class="text-neutral-800 m-0">Galeri</h6>
+                        </div>
 
-                    <div class="mt-8">
-                        <h3 class="text-neutral-800">Madrasah yang Membentuk Generasi Berilmu dan Berakhlak</h3>
-                        <p class="text-neutral-600 text-[16px] mt-4.5 max-w-140">
-                            MTs Attaraqqie hadir sebagai lembaga pendidikan yang menanamkan nilai ilmu, iman, dan akhlak. Melalui pendidikan yang berkualitas, madrasah ini membimbing siswa untuk tumbuh menjadi generasi yang berprestasi dan berkarakter.
-                        </p>
-                        <div class="w-fit mt-7">
-                            <a href="" class="w-fit">
-                                <p class="text-neutral-800 text-[16px] w-fit">Lihat Lebih Banyak</p>
-                                <div class="w-full h-0.5 bg-accent-500"></div>
-                            </a>
+                        <div class="mt-8">
+                            <h3 class="text-neutral-800">Madrasah yang Membentuk Generasi Berilmu dan Berakhlak</h3>
+                            <p class="text-neutral-600 text-[15px] mt-4.5 max-w-140">
+                                MTs Attaraqqie hadir sebagai lembaga pendidikan yang menanamkan nilai ilmu, iman, dan akhlak. Melalui pendidikan yang berkualitas, madrasah ini membimbing siswa untuk tumbuh menjadi generasi yang berprestasi dan berkarakter.
+                            </p>
+                            <div class="w-fit mt-7 btn-underline">
+                                <a href="" class="w-fit">
+                                    <p class="text-neutral-800 text-[15px] w-fit">Lihat Lebih Banyak</p>
+                                    <div class="w-full h-0.5 bg-accent-500"></div>
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -238,135 +328,115 @@
                 <div class="absolute inset-0 flex justify-center items-center text-center">
                     <h1 class="text-neutral-800">Cerita Alumni</h1>
                 </div>
-    
-                <div class="absolute inset-0 flex justify-center items-center max-md:grid-cols-1" id="testimonial-card">
-                    <div class="absolute w-91.25 rounded-[10px] bg-accent/50 backdrop-blur-md p-7 left-[15%] top-0">
+
+                <div class="absolute inset-0 flex justify-center items-center" id="testimonial-card">
+                    <!-- Card 1 -->
+                    <div class="absolute w-91.25 max-md:w-[85vw] rounded-[10px] bg-accent/50 backdrop-blur-md p-7
+                                left-[15%] max-md:left-1/2 max-md:-translate-x-1/2 top-0">
                         <div class="flex items-center gap-4">
                             <div class="w-16 h-16 rounded-full overflow-hidden">
                                 <img src="../assets/Images/Testimonial1.webp" alt="alumni" class="w-full h-full object-cover" />
                             </div>
                             <div>
-                                <p class="text-neutral-800 text-[16px] m-0">Theo Hernandez</p>
-                                <p class="text-neutral-500 text-[14px] m-0 mt-0.2">Alumni 2021 - 2023</p>
+                                <p class="text-neutral-800 text-[15px] m-0">Theo Hernandez</p>
+                                <p class="text-neutral-500 text-[13px] m-0 mt-0.2">Alumni 2021 - 2023</p>
                             </div>
                         </div>
                         <div class="relative my-10">
                             <img src="../assets/Icons/QuotesTop.svg" alt="" class="absolute left-0 -top-1">
-                            <p class="mx-7.5 text-neutral-600 text-[16px]">
-                                Belajar di MTs Attaraqqie memberikan saya banyak pengalaman berharga, baik dalam bidang akademik maupun pembentukan karakter.
-                            </p>
+                            <p class="mx-7.5 text-neutral-600 text-[15px]">Belajar di MTs Attaraqqie memberikan saya banyak pengalaman berharga, baik dalam bidang akademik maupun pembentukan karakter.</p>
                             <img src="../assets/Icons/QuotesBottom.svg" alt="" class="absolute right-0 -bottom-1">
                         </div>
-                        <div class="mx-auto flex justify-center gap-4.5 text-accent-500">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
+                        <div class="mx-auto flex justify-center gap-4.5">
+                            <img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt="">
                         </div>
                     </div>
-                    
-                    <div class="absolute w-91.25 rounded-[10px] bg-accent/50 backdrop-blur-md p-7 right-[15%] top-100">
+
+                    <!-- Card 2 -->
+                    <div class="absolute w-91.25 max-md:w-[85vw] rounded-[10px] bg-accent/50 backdrop-blur-md p-7
+                                right-[15%] max-md:right-auto max-md:left-1/2 max-md:-translate-x-1/2 top-100">
                         <div class="flex items-center gap-4">
                             <div class="w-16 h-16 rounded-full overflow-hidden">
                                 <img src="../assets/Images/Testimonial2.webp" alt="alumni" class="w-full h-full object-cover" />
                             </div>
                             <div>
-                                <p class="text-neutral-800 text-[16px] m-0">Julie Kattleman</p>
-                                <p class="text-neutral-500 text-[14px] m-0 mt-0.2">Alumni 2018 - 2020</p>
+                                <p class="text-neutral-800 text-[15px] m-0">Julie Kattleman</p>
+                                <p class="text-neutral-500 text-[13px] m-0 mt-0.2">Alumni 2018 - 2020</p>
                             </div>
                         </div>
                         <div class="relative my-10">
                             <img src="../assets/Icons/QuotesTop.svg" alt="" class="absolute left-0 -top-1">
-                            <p class="mx-7.5 text-neutral-600 text-[16px]">
-                                Lingkungan madrasah yang nyaman dan dukungan guru membuat saya lebih percaya diri untuk meraih prestasi.
-                            </p>
+                            <p class="mx-7.5 text-neutral-600 text-[15px]">Lingkungan madrasah yang nyaman dan dukungan guru membuat saya lebih percaya diri untuk meraih prestasi.</p>
                             <img src="../assets/Icons/QuotesBottom.svg" alt="" class="absolute right-0 -bottom-1">
                         </div>
-                        <div class="mx-auto flex justify-center gap-4.5 text-accent-500">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
+                        <div class="mx-auto flex justify-center gap-4.5">
+                            <img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt="">
                         </div>
                     </div>
-                    
-                    <div class="absolute w-91.25 rounded-[10px] bg-accent/50 backdrop-blur-md p-7 left-[15%] top-200">
+
+                    <!-- Card 3 -->
+                    <div class="absolute w-91.25 max-md:w-[85vw] rounded-[10px] bg-accent/50 backdrop-blur-md p-7
+                                left-[15%] max-md:left-1/2 max-md:-translate-x-1/2 top-200">
                         <div class="flex items-center gap-4">
                             <div class="w-16 h-16 rounded-full overflow-hidden">
                                 <img src="../assets/Images/Testimonial3.webp" alt="alumni" class="w-full h-full object-cover" />
                             </div>
                             <div>
-                                <p class="text-neutral-800 text-[16px] m-0">Nacho Varga</p>
-                                <p class="text-neutral-500 text-[14px] m-0 mt-0.2">Alumni 2019 - 2022</p>
+                                <p class="text-neutral-800 text-[15px] m-0">Nacho Varga</p>
+                                <p class="text-neutral-500 text-[13px] m-0 mt-0.2">Alumni 2019 - 2022</p>
                             </div>
                         </div>
                         <div class="relative my-10">
                             <img src="../assets/Icons/QuotesTop.svg" alt="" class="absolute left-0 -top-1">
-                            <p class="mx-7.5 text-neutral-600 text-[16px]">
-                                Program keagamaan yang konsisten membantu saya membangun kebiasaan baik yang masih saya terapkan hingga sekarang.
-                            </p>
+                            <p class="mx-7.5 text-neutral-600 text-[15px]">Program keagamaan yang konsisten membantu saya membangun kebiasaan baik yang masih saya terapkan hingga sekarang.</p>
                             <img src="../assets/Icons/QuotesBottom.svg" alt="" class="absolute right-0 -bottom-1">
                         </div>
-                        <div class="mx-auto flex justify-center gap-4.5 text-accent-500">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
+                        <div class="mx-auto flex justify-center gap-4.5">
+                            <img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt="">
                         </div>
                     </div>
-                    
-                    <div class="absolute w-91.25 rounded-[10px] bg-accent/50 backdrop-blur-md p-7 right-[15%] top-300">
+
+                    <!-- Card 4 -->
+                    <div class="absolute w-91.25 max-md:w-[85vw] rounded-[10px] bg-accent/50 backdrop-blur-md p-7
+                                right-[15%] max-md:right-auto max-md:left-1/2 max-md:-translate-x-1/2 top-300">
                         <div class="flex items-center gap-4">
                             <div class="w-16 h-16 rounded-full overflow-hidden">
                                 <img src="../assets/Images/Testimonial4.webp" alt="alumni" class="w-full h-full object-cover" />
                             </div>
                             <div>
-                                <p class="text-neutral-800 text-[16px] m-0">Irine Effron</p>
-                                <p class="text-neutral-500 text-[14px] m-0 mt-0.2">Alumni 2022 - 2024</p>
+                                <p class="text-neutral-800 text-[15px] m-0">Irine Effron</p>
+                                <p class="text-neutral-500 text-[13px] m-0 mt-0.2">Alumni 2022 - 2024</p>
                             </div>
                         </div>
                         <div class="relative my-10">
                             <img src="../assets/Icons/QuotesTop.svg" alt="" class="absolute left-0 -top-1">
-                            <p class="mx-7.5 text-neutral-600 text-[16px]">
-                                Kegiatan sekolah yang beragam membuat masa belajar saya terasa menyenangkan dan penuh makna.
-                            </p>
+                            <p class="mx-7.5 text-neutral-600 text-[15px]">Kegiatan sekolah yang beragam membuat masa belajar saya terasa menyenangkan dan penuh makna.</p>
                             <img src="../assets/Icons/QuotesBottom.svg" alt="" class="absolute right-0 -bottom-1">
                         </div>
-                        <div class="mx-auto flex justify-center gap-4.5 text-accent-500">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
+                        <div class="mx-auto flex justify-center gap-4.5">
+                            <img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt="">
                         </div>
                     </div>
-                    
-                    <div class="absolute w-91.25 rounded-[10px] bg-accent/50 backdrop-blur-md p-7 left-[15%] top-400">
+
+                    <!-- Card 5 -->
+                    <div class="absolute w-91.25 max-md:w-[85vw] rounded-[10px] bg-accent/50 backdrop-blur-md p-7
+                                left-[15%] max-md:left-1/2 max-md:-translate-x-1/2 top-400">
                         <div class="flex items-center gap-4">
                             <div class="w-16 h-16 rounded-full overflow-hidden">
                                 <img src="../assets/Images/Testimonial5.webp" alt="alumni" class="w-full h-full object-cover" />
                             </div>
                             <div>
-                                <p class="text-neutral-800 text-[16px] m-0">Jimmy Salamanca</p>
-                                <p class="text-neutral-500 text-[14px] m-0 mt-0.2">Alumni 2020 - 2022</p>
+                                <p class="text-neutral-800 text-[15px] m-0">Jimmy Salamanca</p>
+                                <p class="text-neutral-500 text-[13px] m-0 mt-0.2">Alumni 2020 - 2022</p>
                             </div>
                         </div>
                         <div class="relative my-10">
                             <img src="../assets/Icons/QuotesTop.svg" alt="" class="absolute left-0 -top-1">
-                            <p class="mx-7.5 text-neutral-600 text-[16px]">
-                                MTs Attaraqqie menjadi tempat yang membimbing saya untuk berkembang dan mempersiapkan masa depan dengan lebih baik.
-                            </p>
+                            <p class="mx-7.5 text-neutral-600 text-[15px]">MTs Attaraqqie menjadi tempat yang membimbing saya untuk berkembang dan mempersiapkan masa depan dengan lebih baik.</p>
                             <img src="../assets/Icons/QuotesBottom.svg" alt="" class="absolute right-0 -bottom-1">
                         </div>
-                        <div class="mx-auto flex justify-center gap-4.5 text-accent-500">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
-                            <img src="../assets/Icons/Star.svg" alt="">
+                        <div class="mx-auto flex justify-center gap-4.5">
+                            <img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt=""><img src="../assets/Icons/Star.svg" alt="">
                         </div>
                     </div>
                 </div>
@@ -374,10 +444,19 @@
         </section>
     </div>
 
-    <section class="h-screen">
-        <div class="py-35 overflow-x-hidden">
-            <div class="relative rounded-[20px] min-h-105 max-md:min-h-80 flex items-center justify-center">
-                <h2 class="text-neutral-800 text-center max-w-150 mix-w-150">Punya Pertanyaan Seputar Sekolah?</h2>
+    <section class="min-h-screen max-md:min-h-0">
+        <div class="py-35 max-lg:py-24 max-md:py-18 overflow-x-hidden">
+            <div class="relative rounded-[20px] min-h-105 max-md:min-h-0 max-md:py-0 flex items-center justify-center">
+                <div class="flex flex-col items-center gap-7">
+                    <h2 class="text-neutral-800 text-center max-w-150 max-md:max-w-[85vw] max-md:text-4xl">Punya Pertanyaan Seputar Sekolah?</h2>
+
+                    <div class="w-fit btn-underline">
+                        <a href="" class="w-fit">
+                            <p class="text-neutral-800 text-[15px] w-fit">Lihat FAQ</p>
+                            <div class="w-full h-0.5 bg-accent-500"></div>
+                        </a>
+                    </div>
+                </div>
 
                 <div class="absolute -left-3 top-37 -rotate-12 max-md:hidden z-3">
                     <img src="../assets/Images/faq1.webp" alt="" class="w-50 h-50 object-cover rounded-lg" />
@@ -408,7 +487,7 @@
 
     <footer class="bg-dark-900 text-dark-100 pt-17.5 pb-6">
         <div class="mx-12.5 max-md:mx-6.25">
-            <div class="flex flex-row justify-between">
+            <div class="flex flex-row justify-between max-lg:flex-col max-lg:gap-10">
                 <div>
                     <div class="relative flex items-center gap-1">
                         <h3 class="text-dark-100 m-0">Mts Attaraqqie</h3>
@@ -416,46 +495,196 @@
                     </div>
                 </div>
 
-                <div class="flex flex-row gap-30">
+                <div class="flex flex-row gap-30 max-lg:gap-12 max-md:flex-col max-md:gap-8">
                     <div>
                         <h6 class="text-dark-100">Navigasi Cepat</h6>
                         <div class="mt-3.5 flex flex-col gap-2">
-                            <a href="" class="text-dark-100/80 text-[16px]">Beranda</a>
-                            <a href="" class="text-dark-100/80 text-[16px]">Tentang Sekolah</a>
-                            <a href="" class="text-dark-100/80 text-[16px]">Home</a>
+                            <a href="" class="text-dark-100/80 text-[15px]">Beranda</a>
+                            <a href="" class="text-dark-100/80 text-[15px]">Tentang Sekolah</a>
+                            <a href="" class="text-dark-100/80 text-[15px]">Berita</a>
                         </div>
                     </div>
     
                     <div>
                         <h6 class="text-dark-100">Alamat</h6>
-                        <p class="text-dark-100/80 text-[16px] mt-3.5 max-w-[320px]">
+                        <p class="text-dark-100/80 text-[15px] mt-3.5 max-w-[320px]">
                             Jl. Syarif Al-Qodri No.35, Kasin, Kec. Klojen, Kota Malang, Jawa Timur 65117
                         </p>
                         <h6 class="text-dark-100 mt-5">Kontak</h6>
-                        <p class="text-dark-100/80 text-[16px] mt-2.5">+62 000 000</p>
-                        <p class="text-dark-100/80 text-[16px] mt-1.5">Attaraqqie@gmail.com</p>
+                        <p class="text-dark-100/80 text-[15px] mt-2.5">+62 000 000</p>
+                        <p class="text-dark-100/80 text-[15px] mt-1.5">Attaraqqie@gmail.com</p>
                     </div>
                 </div>
             </div>
 
             <div class="w-full h-0.5 bg-dark-100/20 mt-12.5"></div>
             <div class="mt-3.5 flex items-center justify-between gap-3.5 max-md:flex-col max-md:items-start">
-                <p class="text-dark-100/70 text-[14px] m-0">© 2026 All rights reserved Mts Attaraqqie</p>
-                <p class="text-dark-100/70 text-[14px] m-0">Web Design by Turbo</p>
+                <p class="text-dark-100/70 text-[13px] m-0">© 2026 All rights reserved Mts Attaraqqie</p>
+                <p class="text-dark-100/70 text-[13px] m-0">Web Design by Turbo</p>
             </div>
         </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"></script>
     <script>
-        document.addEventListener("DOMContentLoaded", (event) => {
-            // gsap code here!
-            const testimonial = document.getElementById("testimonial-card");
-            console.log(testimonial);
-
+        (function () {
             gsap.registerPlugin(ScrollTrigger);
-    
+
+            // --- Lenis smooth scroll (sync dgn GSAP ticker) ---
+            const lenis = new Lenis({ wheelMultiplier: 0.7 });
+            lenis.on('scroll', ScrollTrigger.update);
+            gsap.ticker.add((time) => {
+                lenis.raf(time * 1000);
+            });
+            gsap.ticker.lagSmoothing(0);
+
+            // --- Preload Stats Animation ---
+            function splitTextToMasked(el) {
+                const text = el.textContent;
+                el.innerHTML = "";
+                const chars = [];
+                text.split("").forEach(char => {
+                    if (char === " ") {
+                        el.appendChild(document.createTextNode("\u00A0"));
+                        return;
+                    }
+                    const mask = document.createElement("span");
+                    mask.style.display = "inline-block";
+                    mask.style.overflow = "hidden";
+                    mask.style.verticalAlign = "top";
+                    const inner = document.createElement("span");
+                    inner.style.display = "inline-block";
+                    inner.textContent = char;
+                    mask.appendChild(inner);
+                    el.appendChild(mask);
+                    chars.push(inner);
+                });
+                return chars;
+            }
+
+            const chars1 = splitTextToMasked(document.getElementById("stat-text-1"));
+            const chars2 = splitTextToMasked(document.getElementById("stat-text-2"));
+
+            function splitWordsToMasked(el) {
+                const words = el.textContent.split(" ");
+                el.innerHTML = "";
+                const inners = [];
+                words.forEach((word, i) => {
+                    if (i > 0) el.appendChild(document.createTextNode(" "));
+                    const mask = document.createElement("span");
+                    mask.style.display = "inline-block";
+                    mask.style.overflow = "hidden";
+                    mask.style.verticalAlign = "top";
+                    const inner = document.createElement("span");
+                    inner.style.display = "inline-block";
+                    inner.textContent = word;
+                    mask.appendChild(inner);
+                    el.appendChild(mask);
+                    inners.push(inner);
+                });
+                return inners;
+            }
+
+            const titleWords = splitWordsToMasked(document.getElementById("hero-title"));
+
+            gsap.set(chars1, { xPercent: 100 });
+            gsap.set(chars2, { xPercent: 100 });
+            gsap.set(titleWords, { yPercent: 100 });
+
+            // --- Preload: initial hidden states (foto hero saja di detik 0) ---
+            gsap.set("nav > img", { opacity: 0, scale: 0.92 });
+            gsap.set(".nav-pill", { opacity: 0, y: -14 });
+            gsap.set("#hamburger > div", { opacity: 0, x: -10 });
+            gsap.set("#hero-title + div", { scale: 0 });
+            gsap.set("#hero-line", { scaleX: 0, transformOrigin: "left center" });
+            gsap.set(["#stat-num-1", "#stat-num-2"], { opacity: 0 });
+
+            const preloadTl = gsap.timeline({ delay: 0.25 });
+
+            // Navbar
+            preloadTl.to("nav > img", { opacity: 1, scale: 1, duration: 0.6, ease: "power2.out" }, 0);
+            preloadTl.to(".nav-pill", { opacity: 1, y: 0, duration: 0.5, stagger: 0.08, ease: "power2.out" }, 0.1);
+            preloadTl.to("#hamburger > div", { opacity: 1, x: 0, duration: 0.4, stagger: 0.06, ease: "power2.out" }, 0.15);
+
+            // Title per-word mask + dot + line
+            preloadTl.to(titleWords, { yPercent: 0, duration: 0.7, stagger: 0.12, ease: "power2.out" }, 0.45);
+            preloadTl.to("#hero-title + div", { scale: 1, duration: 0.5, ease: "back.out(2)" }, 1.3);
+            preloadTl.to("#hero-line", { scaleX: 1, duration: 0.8, ease: "power2.out" }, 0.7);
+
+            // Stats
+            preloadTl.to("#stat-line-1", { scaleX: 1, duration: 0.8, ease: "power2.out" }, 0.8);
+            preloadTl.to("#stat-line-2", { scaleX: 1, duration: 0.8, ease: "power2.out" }, 1.0);
+            preloadTl.to(chars1, { xPercent: 0, duration: 0.5, stagger: 0.05, ease: "power2.out" }, 0.9);
+            preloadTl.to(chars2, { xPercent: 0, duration: 0.5, stagger: 0.05, ease: "power2.out" }, 1.1);
+            preloadTl.to("#stat-num-1", { opacity: 1, duration: 0.2 }, 1.0);
+            preloadTl.to("#stat-num-2", { opacity: 1, duration: 0.2 }, 1.2);
+
+            const c1 = { val: 0 }, c2 = { val: 0 };
+            preloadTl.to(c1, {
+                val: 130, duration: 1.2, ease: "power1.out",
+                onUpdate: () => { document.getElementById("stat-num-1").textContent = Math.round(c1.val) + "+"; }
+            }, 1.0);
+            preloadTl.to(c2, {
+                val: 30, duration: 1, ease: "power1.out",
+                onUpdate: () => { document.getElementById("stat-num-2").textContent = Math.round(c2.val) + "+"; }
+            }, 1.2);
+
+            // --- About scroll reveal ---
+            const aboutTl = gsap.timeline({
+                scrollTrigger: {
+                    trigger: "#about-img",
+                    start: "top 75%",
+                    once: true,
+                }
+            });
+            aboutTl.from("#about-img", {
+                y: 40,
+                opacity: 0,
+                duration: 0.8,
+                ease: "power2.out",
+            }, 0);
+            aboutTl.from(".about-item", {
+                opacity: 0,
+                y: 20,
+                duration: 0.7,
+                stagger: 0.1,
+                ease: "power2.out",
+            }, 0.85);
+
+            // --- News cards scroll reveal ---
+            const newsTl = gsap.timeline({
+                scrollTrigger: {
+                    trigger: ".news-card",
+                    start: "top 75%",
+                    once: true,
+                }
+            });
+            gsap.utils.toArray(".news-card").forEach((card, i) => {
+                const at = i * 0.15;
+                newsTl.from(card.querySelector("img"), {
+                    y: 40,
+                    opacity: 0,
+                    duration: 0.8,
+                    ease: "power2.out",
+                }, at);
+                newsTl.from(card.querySelector(".news-text"), {
+                    y: 20,
+                    opacity: 0,
+                    duration: 0.7,
+                    ease: "power2.out",
+                }, at + 0.85);
+                newsTl.from(card.querySelector(".btn-underline"), {
+                    y: 20,
+                    opacity: 0,
+                    duration: 0.7,
+                    ease: "power2.out",
+                }, at + 1.0);
+            });
+
+            // --- Testimonial Scroll ---
+            const testimonial = document.getElementById("testimonial-card");
             gsap.fromTo(testimonial, {
                 y: 800,
             },
@@ -469,7 +698,103 @@
                 },
                 y: -2000,
             });
-        });
+
+            // Custom cursor
+            const cursor = document.querySelector(".cursor");
+            let cursorLocked = false;
+            let mouseX = 0;
+            let mouseY = 0;
+
+            // Set initial centering offset once
+            gsap.set(cursor, { xPercent: -50, yPercent: -50 });
+
+            // quickTo reuses a single tween — do not kill these instances
+            const moveCursorX = gsap.quickTo(cursor, "x", { duration: 0.2, ease: "power2.out" });
+            const moveCursorY = gsap.quickTo(cursor, "y", { duration: 0.2, ease: "power2.out" });
+
+            const onPointerMove = (e) => {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+                if (cursorLocked) return;
+                moveCursorX(mouseX);
+                moveCursorY(mouseY);
+            };
+
+            window.addEventListener("pointermove", onPointerMove);
+
+            // Cursor snaps to the dot inside nav Berita on hover
+            const navBerita = document.getElementById("nav-berita");
+            const navDot = navBerita.querySelector("div");
+
+            navBerita.addEventListener("mouseenter", () => {
+                cursorLocked = true;
+
+                // Pause only the backing tween of quickTo, not the instance itself
+                // This stops the in-flight follow animation without destroying the quickTo instance
+                if (moveCursorX.tween) moveCursorX.tween.pause();
+                if (moveCursorY.tween) moveCursorY.tween.pause();
+
+                const rect = navDot.getBoundingClientRect();
+                const dotX = rect.left + rect.width / 2 - -0.4;
+                const dotY = rect.top + rect.height / 2 + 0.5;
+
+                // Use quickTo for the snap as well — keeps one consistent mechanism
+                moveCursorX(dotX);
+                moveCursorY(dotY);
+            });
+
+            navBerita.addEventListener("mouseleave", () => {
+                cursorLocked = false;
+
+                // Immediately resume following from last known mouse position
+                moveCursorX(mouseX);
+                moveCursorY(mouseY);
+            });
+
+            // Button underline hover animation
+            const underlineBtns = document.querySelectorAll(".btn-underline");
+            underlineBtns.forEach((btn) => {
+                const line = btn.querySelector("a > div");
+                if (!line) return;
+
+                gsap.set(line, { scaleX: 1, transformOrigin: "left" });
+
+                const tl = gsap.timeline({ paused: true });
+
+                tl.to(line, { scaleX: 0, transformOrigin: "right", duration: 0.4, ease: "power2.in" })
+                  .set(line, { transformOrigin: "left" })
+                  .to(line, { scaleX: 1, duration: 0.35, ease: "power2.out" });
+
+                btn.addEventListener("mouseenter", () => {
+                    tl.restart();
+                });
+
+                btn.addEventListener("mouseleave", () => {
+                    tl.reverse();
+                });
+            });
+
+            // Feature card hover
+            const featureCards = document.querySelectorAll('.feature-card');
+            const featureContainer = featureCards[0]?.parentElement;
+            let featureLastHovered = document.querySelector('.feature-card.feature-open') || featureCards[0];
+
+            if (featureCards.length && window.innerWidth > 768) {
+                featureCards.forEach(card => {
+                    card.addEventListener('mouseenter', () => {
+                        featureCards.forEach(c => c.classList.remove('feature-open'));
+                        card.classList.add('feature-open');
+                        featureLastHovered = card;
+                    });
+                });
+                if (featureContainer) {
+                    featureContainer.addEventListener('mouseleave', () => {
+                        featureCards.forEach(c => c.classList.remove('feature-open'));
+                        featureLastHovered.classList.add('feature-open');
+                    });
+                }
+            }
+        })();
     </script>
 </body>
 </html>

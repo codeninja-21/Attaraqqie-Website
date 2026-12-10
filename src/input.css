@@ -48,27 +48,27 @@
     }
 
     h1 {
-        @apply text-[84px] max-lg:text-[46px] max-md:text-[46px] max-sm:text-[46px];
+        @apply text-[76px] max-lg:text-[42px] max-md:text-[42px] max-sm:text-[42px];
     }
 
     h2 {
-        @apply text-[64px] max-lg:text-[46px] max-md:text-[40px] max-sm:text-[40px];
+        @apply text-[56px] max-lg:text-[40px] max-md:text-[36px] max-sm:text-[36px];
     }
 
     h3 {
-        @apply text-[32px] max-lg:text-[24px] max-md:text-[24px] max-sm:text-[24px];
+        @apply text-[28px] max-lg:text-[22px] max-md:text-[22px] max-sm:text-[22px];
     }
 
     h4 {
-        @apply text-[28px] max-lg:text-[28px] max-md:text-[28px] max-sm:text-[28px];
+        @apply text-[24px] max-lg:text-[24px] max-md:text-[24px] max-sm:text-[24px];
     }
 
     h5 {
-        @apply text-[22px] max-lg:text-[22px] max-md:text-[22px] max-sm:text-[22px];
+        @apply text-[20px] max-lg:text-[20px] max-md:text-[20px] max-sm:text-[20px];
     }
 
     h6 {
-        @apply text-[18px] max-lg:text-[18px] max-md:text-[18px] max-sm:text-[18px];
+        @apply text-[16px] max-lg:text-[16px] max-md:text-[16px] max-sm:text-[16px];
     }
 
     p {
@@ -80,4 +80,67 @@
         @apply font-jakarta;
         font-weight: 500;
     }
+}
+
+.nav-link {
+    transition: opacity 0.3s ease;
+}
+.nav-links:hover .nav-link:not(:hover) {
+    opacity: 0.4;
+}
+
+.feature-card {
+    background-color: rgb(212 212 212 / 0.3);
+    transition: background-color 0.3s ease-in-out;
+}
+.feature-card .feature-image {
+    max-width: 0;
+    opacity: 0;
+    overflow: hidden;
+    flex-shrink: 0;
+    transition: max-width 0.5s ease-in-out, opacity 0.3s ease-in-out;
+}
+.feature-card.feature-open .feature-image {
+    max-width: 245px;
+    opacity: 1;
+}
+.feature-card.feature-open {
+    background-color: rgb(219 234 254 / 0.5);
+}
+.feature-card .feature-arrow {
+    fill: #404040;
+    transform: rotate(0deg);
+    transition: all 0.3s ease-in-out;
+}
+.feature-card.feature-open .feature-arrow {
+    fill: #1E88C8;
+    transform: rotate(45deg);
+}
+@media (max-width: 767px) {
+    .feature-card .feature-image {
+        max-width: none;
+        opacity: 1;
+        overflow: visible;
+    }
+    .feature-card {
+        background-color: rgb(219 234 254 / 0.5);
+    }
+    .feature-card .feature-arrow {
+        fill: #1E88C8;
+        transform: rotate(45deg);
+    }
+}
+
+/* Lenis smooth scroll */
+html.lenis, html.lenis body {
+    height: auto;
+}
+.lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+    overflow: hidden;
 }
